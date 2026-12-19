@@ -1,7 +1,12 @@
-plugins { id 'com.android.application' }
+
+plugins {
+    id 'com.android.application' version '8.7.3'
+}
+
 android {
     namespace 'com.example.aiidentityfinder'
     compileSdk 35
+
     defaultConfig {
         applicationId 'com.example.aiidentityfinder'
         minSdk 23
